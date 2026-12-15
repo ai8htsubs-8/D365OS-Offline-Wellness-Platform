@@ -1,0 +1,9 @@
+export 'calculators/insight_summary_generator.dart';
+export 'calculators/insights_trend_calculator.dart';
+export 'models/insight_models.dart';
+export 'patterns/insight_pattern_detector.dart';
+export 'providers/insights_providers.dart';
+export 'recommendations/insight_recommendation_generator.dart';
+export 'repositories/insight_snapshot_repository.dart';
+export 'services/insights_engine_service.dart';
+export 'validators/insight_snapshot_validator.dart';

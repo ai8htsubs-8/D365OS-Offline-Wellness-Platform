@@ -1,0 +1,85 @@
+import '../models/knowledge_models.dart';
+
+final List<RuleTemplate> ruleTemplates = <RuleTemplate>[
+  RuleTemplate(
+    identifier: 'if_sleep_low',
+    title: 'If sleep low',
+    description: 'Recommend recovery when sleep falls below target.',
+    trigger: RuleTrigger.sleepLow,
+    conditionKey: 'sleep_minutes_below_target',
+    recommendationIdentifiers: const <String>[
+      'recovery_advice',
+      'sleep_advice',
+    ],
+    enabled: true,
+  ),
+  RuleTemplate(
+    identifier: 'if_workout_missed',
+    title: 'If workout missed',
+    description:
+        'Recommend a substitute training action after a missed workout.',
+    trigger: RuleTrigger.workoutMissed,
+    conditionKey: 'workout_status_missed',
+    recommendationIdentifiers: const <String>['workout_reminder'],
+    enabled: true,
+  ),
+  RuleTemplate(
+    identifier: 'if_smoking_increased',
+    title: 'If smoking increased',
+    description: 'Recommend a non-judgmental smoking reduction action.',
+    trigger: RuleTrigger.smokingIncreased,
+    conditionKey: 'smoking_count_above_baseline',
+    recommendationIdentifiers: const <String>[
+      'smoking_reduction_encouragement',
+    ],
+    enabled: true,
+  ),
+  RuleTemplate(
+    identifier: 'if_hydration_low',
+    title: 'If hydration low',
+    description: 'Recommend hydration when intake is behind pace.',
+    trigger: RuleTrigger.hydrationLow,
+    conditionKey: 'hydration_below_target',
+    recommendationIdentifiers: const <String>['hydration_reminder'],
+    enabled: true,
+  ),
+  RuleTemplate(
+    identifier: 'if_streak_broken',
+    title: 'If streak broken',
+    description: 'Recommend reset behavior when a streak breaks.',
+    trigger: RuleTrigger.streakBroken,
+    conditionKey: 'streak_broken',
+    recommendationIdentifiers: const <String>['recovery_advice'],
+    enabled: true,
+  ),
+  RuleTemplate(
+    identifier: 'if_phase_changed',
+    title: 'If phase changed',
+    description: 'Recommend review when the journey enters a new phase.',
+    trigger: RuleTrigger.phaseChanged,
+    conditionKey: 'phase_number_changed',
+    recommendationIdentifiers: const <String>['workout_reminder'],
+    enabled: true,
+  ),
+  RuleTemplate(
+    identifier: 'if_sunday',
+    title: 'If Sunday',
+    description: 'Recommend measurement and review on weekly cadence.',
+    trigger: RuleTrigger.sunday,
+    conditionKey: 'weekday_sunday',
+    recommendationIdentifiers: const <String>['appearance_reminder'],
+    enabled: true,
+  ),
+  RuleTemplate(
+    identifier: 'if_progress_excellent',
+    title: 'If progress excellent',
+    description: 'Recommend maintaining standards when progress is strong.',
+    trigger: RuleTrigger.progressExcellent,
+    conditionKey: 'overall_score_high',
+    recommendationIdentifiers: const <String>[
+      'workout_reminder',
+      'sleep_advice',
+    ],
+    enabled: true,
+  ),
+];

@@ -1,0 +1,10 @@
+export '../knowledge/nutrition/nutrition_food_policy.dart';
+export 'calculators/nutrition_score_calculator.dart';
+export 'knowledge/food_knowledge_base.dart';
+export 'models/nutrition_models.dart';
+export 'providers/nutrition_providers.dart';
+export 'recommendations/nutrition_recommendation_generator.dart';
+export 'repositories/nutrition_engine_repository.dart';
+export 'services/nutrition_engine_service.dart';
+export 'templates/meal_templates.dart';
+export 'validators/nutrition_validator.dart';

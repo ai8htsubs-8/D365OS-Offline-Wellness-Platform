@@ -1,0 +1,68 @@
+import '../models/knowledge_models.dart';
+
+final List<ScoringDefinition> scoringDefinitions = <ScoringDefinition>[
+  ScoringDefinition(
+    identifier: 'score_discipline',
+    category: ScoreCategory.discipline,
+    weight: 0.18,
+    minimumValue: 0,
+    maximumValue: 100,
+    description: 'Completion and streak consistency across core habits.',
+  ),
+  ScoringDefinition(
+    identifier: 'score_movement',
+    category: ScoreCategory.movement,
+    weight: 0.14,
+    minimumValue: 0,
+    maximumValue: 100,
+    description: 'Walking, steps, mobility, and light movement consistency.',
+  ),
+  ScoringDefinition(
+    identifier: 'score_fitness',
+    category: ScoreCategory.fitness,
+    weight: 0.14,
+    minimumValue: 0,
+    maximumValue: 100,
+    description: 'Workout completion and strength habit consistency.',
+  ),
+  ScoringDefinition(
+    identifier: 'score_nutrition',
+    category: ScoreCategory.nutrition,
+    weight: 0.12,
+    minimumValue: 0,
+    maximumValue: 100,
+    description: 'Protein and meal-template adherence.',
+  ),
+  ScoringDefinition(
+    identifier: 'score_recovery',
+    category: ScoreCategory.recovery,
+    weight: 0.12,
+    minimumValue: 0,
+    maximumValue: 100,
+    description: 'Sleep, meditation, stretching, and recovery signals.',
+  ),
+  ScoringDefinition(
+    identifier: 'score_appearance',
+    category: ScoreCategory.appearance,
+    weight: 0.10,
+    minimumValue: 0,
+    maximumValue: 100,
+    description: 'Grooming, skin, beard, buzz cut, and scalp standards.',
+  ),
+  ScoringDefinition(
+    identifier: 'score_consistency',
+    category: ScoreCategory.consistency,
+    weight: 0.10,
+    minimumValue: 0,
+    maximumValue: 100,
+    description: 'Cadence stability across repeated behaviors.',
+  ),
+  ScoringDefinition(
+    identifier: 'score_overall',
+    category: ScoreCategory.overall,
+    weight: 1,
+    minimumValue: 0,
+    maximumValue: 100,
+    description: 'Weighted aggregate of all score categories.',
+  ),
+];

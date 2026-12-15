@@ -1,0 +1,11 @@
+export 'calculators/appearance_score_calculator.dart';
+export 'knowledge/appearance_knowledge.dart';
+export 'models/appearance_models.dart';
+export 'providers/appearance_providers.dart';
+export 'recommendations/appearance_recommendation_generator.dart';
+export 'repositories/appearance_progress_photo_repository.dart';
+export 'repositories/appearance_routine_log_repository.dart';
+export 'repositories/appearance_snapshot_repository.dart';
+export 'services/appearance_engine_service.dart';
+export 'templates/appearance_templates.dart';
+export 'validators/appearance_validator.dart';

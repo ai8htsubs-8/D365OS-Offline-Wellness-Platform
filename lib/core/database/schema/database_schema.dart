@@ -1,0 +1,90 @@
+import 'package:sqflite/sqflite.dart';
+
+final class D365DatabaseSchema {
+  const D365DatabaseSchema._();
+
+  static const int version = 10;
+
+  static const List<String> requiredTables = <String>[
+    'achievements',
+    'app_settings',
+    'appearance_routine_logs',
+    'appearance_snapshots',
+    'audit_logs',
+    'backup_records',
+    'body_measurements',
+    'daily_plans',
+    'discipline_snapshots',
+    'transformation_snapshots',
+    'execution_plans',
+    'grooming_logs',
+    'health_readings',
+    'health_connect_records',
+    'health_connect_sync_runs',
+    'insight_snapshots',
+    'mission_instances',
+    'nutrition_logs',
+    'progress_photos',
+    'recovery_snapshots',
+    'reminders',
+    'ritual_tasks',
+    'reports',
+    'routine_instances',
+    'scalp_care_logs',
+    'security_profile',
+    'sleep_logs',
+    'smoking_logs',
+    'step_logs',
+    'water_logs',
+    'workout_exercises',
+    'user_profile',
+    'workout_plans',
+    'workout_sessions',
+  ];
+
+  static const List<String> requiredIndexes = <String>[
+    'idx_audit_logs_created_at',
+    'idx_appearance_routine_logs_date',
+    'idx_appearance_routine_logs_category_action',
+    'idx_appearance_snapshots_date',
+    'idx_appearance_snapshots_score',
+    'idx_body_measurements_measurement_date',
+    'idx_daily_plans_plan_date',
+    'idx_discipline_snapshots_date',
+    'idx_transformation_snapshots_date',
+    'idx_transformation_snapshots_overall_score',
+    'idx_transformation_snapshots_risk_level',
+    'idx_grooming_logs_log_date',
+    'idx_health_readings_date_metric',
+    'idx_health_connect_records_date_metric',
+    'idx_health_connect_records_source',
+    'idx_health_connect_sync_completed',
+    'idx_insight_snapshots_date',
+    'idx_insight_snapshots_category',
+    'idx_insight_snapshots_severity',
+    'idx_execution_plans_date',
+    'idx_mission_instances_date',
+    'idx_nutrition_logs_log_date',
+    'idx_progress_photos_photo_date',
+    'idx_recovery_snapshots_date',
+    'idx_recovery_snapshots_score',
+    'idx_recovery_snapshots_status',
+    'idx_reminders_scheduled_time',
+    'idx_routine_instances_date',
+    'idx_ritual_tasks_daily_plan_id',
+    'idx_ritual_tasks_task_date',
+    'idx_scalp_care_logs_log_date',
+    'idx_sleep_logs_sleep_date',
+    'idx_smoking_logs_log_date',
+    'idx_step_logs_log_date',
+    'idx_water_logs_log_date',
+    'idx_workout_sessions_session_date',
+    'idx_workout_plans_identifier',
+    'idx_workout_exercises_session',
+    'idx_user_profile_updated_at',
+  ];
+
+  static Future<void> configure(Database db) async {
+    await db.execute('PRAGMA foreign_keys = ON');
+  }
+}
